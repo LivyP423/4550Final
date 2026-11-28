@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="shop.css">
+    <title>Livy's Luxury Laundry</title>
+</head>
+<body>
+    <header>
+        <h1>
+            LIVY'S LUXURY LAUNDRY
+        </h1>
+        <h4>
+            The easiest way to get your laundry needs.
+        </H4>
+        <a href="shop.php" class="cart-icon">🛒</a>
+    </header>
+    <main>
+    <div class="item-grid">
+        <div class="item">
+        <h2>Liquid Detergent</h2>
+        <h3>Tide</h3>
+        <img src="images\tide.png" alt="Tide Detergent">
+        <p>$8.25</p>
+        <form method="POST" action="shop.php">
+        <input type="hidden" name="item_id" value="1">
+        <button class="add-btn" type="submit">Add to cart</button>
+        </form>
+        </div>
+        <div class="item">
+        <h2>Bleach</h2>
+        <h3>Clorox</h3>
+        <img src="images\bleach.png" alt="Clorox Bleach">
+        <p>$3.99</p>
+        <form method="POST" action="shop.php">
+        <input type="hidden" name="item_id" value="2">
+        <button class="add-btn" type="submit">Add to cart</button>
+        </form>
+        </div>
+        <div class="item">
+        <h2>Fabric Softener</h2>
+        <h3>Downy</h3>
+        <img src="images\fabricsoftener.png" alt="Fabric Softener">
+        <p>$3.75</p>
+        <form method="POST" action="shop.php">
+  <input type="hidden" name="item_id" value="3">
+  <button class="add-btn" type="submit">Add to cart</button>
+</form>
+        </div>
+        <div class="item">
+        <h2>Dryer Sheets</h2>
+        <h3>Snuggle</h3>
+        <img src="images\snuggle.png" alt="Snuggle Dryer Sheets">
+        <p>$2.65</p>
+        <form method="POST" action="shop.php">
+  <input type="hidden" name="item_id" value="4">
+  <button class="add-btn" type="submit">Add to cart</button>
+</form>
+        </div>
+        <div class="item">
+        <h2>Scent Beads</h2>
+        <h3>Gain</h3>
+        <img src="images\scentbeads.png" alt="Scent Beads">
+        <p>$1.50</p>
+        <form method="POST" action="shop.php">
+  <input type="hidden" name="item_id" value="5">
+  <button class="add-btn" type="submit">Add to cart</button>
+</form>
+        </div>
+        <div class="item">
+        <h2>Stain Remover</h2>
+        <h3>Oxiclean</h3>
+        <img src="images\oxiclean.png" alt="Stain Remover">
+        <p>$2.00</p>
+      <form method="POST" action="shop.php">
+  <input type="hidden" name="item_id" value="6">
+  <button class="add-btn" type="submit">Add to cart</button>
+</form>
+        </div>
+    </div>
+    </main>
+
+</body>
+</html>

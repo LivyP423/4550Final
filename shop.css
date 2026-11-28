@@ -1,0 +1,39 @@
+header {
+  position: relative;
+}
+
+.cart-icon {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 28px;
+  border: 2px solid blueviolet;
+  border-radius: 0;
+  background-color: rgb(227, 213, 241);
+  padding: 8px 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+    background-color: #ffc5d3;
+    font-size: large;
+    text-align: center;
+
+}
+
+.item img {  width: 200px;  height: 200px;  object-fit: contain;  display: block;  margin: 0 auto;} 
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 128px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+
+h2 {
+    color:darkblue
+}
