@@ -1,0 +1,60 @@
+body {
+    flex-direction: column;
+    align-items: center;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+}
+h1 {
+    text-align: center;
+}
+.remote {
+    width: 320px;
+    height: 600px;
+    background-image: url('remote.png');
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+    padding: 80px 20px 20px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    justify-items: center;
+    align-content: start;
+}
+.remote button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+.remote button img {
+    width: 128px;
+    height: 128px;
+    image-rendering: pixelated;
+    display: block;
+}
+.remote .checkout-form {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+.remote .checkout-btn {
+    background: #f0f0f0;
+    border: 2px outset #767676;
+    padding: 4px 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.remote button {
+    position: relative;
+}
+.remote button span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight:bolder;
+    font-size: 15px;
+    color: #222;
+    pointer-events: none;
+}
