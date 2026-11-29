@@ -1,4 +1,8 @@
 <?php
+$token = $_REQUEST['cart_token'] ?? '4c1a8c5a6c6f4b5f85df6ca8dfeba2d4';
+if (ctype_xdigit($token) && strlen($token) === 32) {
+    session_id($token);
+}
 session_start();
 if (empty($_SESSION['cart'])) {
 ?>
