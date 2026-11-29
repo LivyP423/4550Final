@@ -45,7 +45,7 @@ foreach ($_SESSION['cart'] as $cartId) {
   $total += $items[$cartId]['price'];
 }
 $_SESSION['total'] = $total;
-$_SESSION['grand_total'] = (($total * 1.09) + 3.99);
+$_SESSION['grand_total'] = ($total + ($total * .09) + 3.99);
 
 ?>
 <!DOCTYPE html>
