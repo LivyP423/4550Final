@@ -51,32 +51,32 @@ if ($json !== false) {
   <div class="remote">
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="1">
-      <button type="submit" <?php echo in_array(1, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(1, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Tide"><span>Tide</span></button>
+      <button type="submit" <?php echo in_array(1, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(1, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Tide"><span>Tide Detergent</span></button>
     </form>
 
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="2">
-      <button type="submit" <?php echo in_array(2, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(2, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Clorox"><span>Clorox</span></button>
+      <button type="submit" <?php echo in_array(2, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(2, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Clorox"><span>Clorox Bleach</span></button>
     </form>
 
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="3">
-      <button type="submit" <?php echo in_array(3, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(3, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Downy"><span>Downy</span></button>
+      <button type="submit" <?php echo in_array(3, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(3, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Downy"><span>Downy Fabric Softener</span></button>
     </form>
 
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="4">
-      <button type="submit" <?php echo in_array(4, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(4, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Snuggle"><span>Snuggle</span></button>
+      <button type="submit" <?php echo in_array(4, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(4, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Snuggle"><span>Snuggle Dryer Sheets</span></button>
     </form>
 
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="5">
-      <button type="submit" <?php echo in_array(5, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(5, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Gain"><span>Gain</span></button>
+      <button type="submit" <?php echo in_array(5, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(5, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Gain"><span>Gain Scent Beads</span></button>
     </form>
 
     <form method="POST" action="remote.php">
       <input type="hidden" name="item_id" value="6">
-      <button type="submit" <?php echo in_array(6, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(6, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Oxiclean"><span>Oxiclean</span></button>
+      <button type="submit" <?php echo in_array(6, $cart, true) ? 'disabled' : ''; ?>><img src="<?php echo in_array(6, $cart, true) ? 'buttonOn.png' : 'buttonOff.png'; ?>" alt="Oxiclean"><span>Oxiclean Stain Remover</span></button>
     </form>
 
     <form class="checkout-form" method="POST" action="remote.php">
